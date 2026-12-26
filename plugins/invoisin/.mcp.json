@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "invoisin": {
+      "type": "http",
+      "url": "https://invoisin.com/mcp"
+    }
+  }
+}

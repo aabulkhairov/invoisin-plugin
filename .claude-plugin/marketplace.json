@@ -1,0 +1,17 @@
+{
+  "name": "invoisin",
+  "description": "Invoisin's plugin for Claude Code and Cowork.",
+  "owner": {
+    "name": "Nocodo LTD",
+    "url": "https://nocodo.tech",
+    "email": "support@invoisin.com"
+  },
+  "plugins": [
+    {
+      "name": "invoisin",
+      "source": "./plugins/invoisin",
+      "description": "Track time, bill unbilled hours, draft quotes and import your history from other tools, in Invoisin: invoicing and time tracking for service companies.",
+      "category": "productivity"
+    }
+  ]
+}

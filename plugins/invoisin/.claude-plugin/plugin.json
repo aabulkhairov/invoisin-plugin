@@ -1,0 +1,20 @@
+{
+  "name": "invoisin",
+  "version": "1.0.0",
+  "description": "Track time, bill unbilled hours, draft quotes and import your history from other tools, in Invoisin: invoicing and time tracking for service companies.",
+  "author": {
+    "name": "Nocodo LTD",
+    "url": "https://nocodo.tech"
+  },
+  "homepage": "https://invoisin.com",
+  "license": "MIT",
+  "keywords": [
+    "time-tracking",
+    "invoicing",
+    "quotes",
+    "freelance",
+    "harvest",
+    "import"
+  ],
+  "privacyPolicyUrl": "https://invoisin.com/privacy"
+}

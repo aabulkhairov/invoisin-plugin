@@ -1,0 +1,20 @@
+{
+  "name": "invoisin",
+  "interface": {
+    "displayName": "Invoisin"
+  },
+  "plugins": [
+    {
+      "name": "invoisin",
+      "source": {
+        "source": "local",
+        "path": "./plugins/invoisin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
