@@ -33,6 +33,12 @@ The first time a skill needs your workspace, your assistant opens Invoisin's sig
 - An import shows a preview first and saves nothing until you agree. It can be undone until its records are used.
 - An administrator can disconnect it at any time under Settings → API tokens.
 
+### Changing and deleting
+
+With your permission, the assistant can also change and delete things in your workspace. It can permanently delete projects with their time, clients without invoices, time entries, tasks, draft invoices and draft quotes, remove bookings and time off, and undo an import. It can finalize a draft invoice or void an open one, which also updates QuickBooks or Xero if you connected them, and edit a quote the client can already see. An administrator can use it to invite people by email, remove them and change their roles. It never emails invoices or quotes to your clients and never takes or makes payments.
+
+### What runs on your computer
+
 The plugin holds only instructions and the address of Invoisin's server, `https://invoisin.com/mcp`. It contains no scripts or programs. Two skills may ask your assistant to run a command in your terminal, under your assistant's own permission settings:
 
 - `log-coding-session` reads your commit history with `git log` when you ask to log a day or a range.
