@@ -29,11 +29,14 @@ The first time a skill needs your workspace, your assistant opens Invoisin's sig
 ## What it can and can't do
 
 - It acts as you, within your role in the workspace. A member can log and correct their own time; importing takes an administrator.
-- Invoices and quotes are always drafts. You review and send them in Invoisin.
+- New invoices and quotes start as drafts. You review and send them in Invoisin.
 - An import shows a preview first and saves nothing until you agree. It can be undone until its records are used.
 - An administrator can disconnect it at any time under Settings → API tokens.
 
-The plugin holds only instructions and the address of Invoisin's server, `https://invoisin.com/mcp`. It runs no code of its own.
+The plugin holds only instructions and the address of Invoisin's server, `https://invoisin.com/mcp`. It contains no scripts or programs. Two skills may ask your assistant to run a command in your terminal, under your assistant's own permission settings:
+
+- `log-coding-session` reads your commit history with `git log` when you ask to log a day or a range.
+- `import-data` uploads the CSV files you chose to invoisin.com with `curl`. Without a terminal, the assistant sends their text through the connection instead.
 
 ## Help
 

@@ -21,7 +21,7 @@
   "interface": {
     "displayName": "Invoisin",
     "shortDescription": "Time, invoices and quotes",
-    "longDescription": "Invoisin is invoicing and time tracking for service companies: freelancers, agencies, consultants and law firms.\n\nLog hours by describing the work, or turn a coding session into a time entry with a note a client can read. See what hasn't been billed and draft the invoice. Draft quotes from a brief. Review the week for gaps and overdue invoices. Bring clients, time, expenses and invoices over from another system as CSV, with a preview before anything is saved and an undo after.\n\nInvoices and quotes are always drafts: a person reviews and sends them in Invoisin. What the assistant can reach follows your role in the workspace and the access you choose when you connect.",
+    "longDescription": "Invoisin is invoicing and time tracking for service companies: freelancers, agencies, consultants and law firms.\n\nLog hours by describing the work, or turn a coding session into a time entry with a note a client can read. See what hasn't been billed and draft the invoice. Draft quotes from a brief. Review the week for gaps and overdue invoices. Bring clients, time, expenses and invoices over from another system as CSV, with a preview before anything is saved and an undo after.\n\nNew invoices and quotes start as drafts: a person reviews and sends them in Invoisin. What the assistant can reach follows your role in the workspace and the access you choose when you connect.",
     "category": "Productivity",
     "capabilities": [
       "Read",

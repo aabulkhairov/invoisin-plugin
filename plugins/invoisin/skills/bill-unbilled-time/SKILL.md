@@ -12,4 +12,4 @@ description: Find work in Invoisin that hasn't been invoiced and draft the invoi
 5. Call `create_invoice` with only `client_id`. That bills all of the client's unbilled time and marks it as billed. It has no date range: if the user wants only part of it, such as last month, say that this is done in Invoisin, on the client's or project's page. Don't pass `line_items` that copy tracked hours: they would stay unbilled and could be billed twice.
 6. Report each draft's number, total and what it covers.
 
-Invoices are always drafts. Say that the user reviews and sends them in Invoisin, and never say that one was sent.
+New invoices start as drafts. Say that the user reviews and sends them in Invoisin, and never say that one was sent.

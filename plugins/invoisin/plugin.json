@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "Invoisin",
         "shortDescription": "Time, invoices and quotes",
-        "longDescription": "Invoisin is invoicing and time tracking for service companies: freelancers, agencies, consultants and law firms.\n\nLog hours by describing the work, or turn a coding session into a time entry with a note a client can read. See what hasn't been billed and draft the invoice. Draft quotes from a brief. Review the week for gaps and overdue invoices. Bring clients, time, expenses and invoices over from another system as CSV, with a preview before anything is saved and an undo after.\n\nInvoices and quotes are always drafts: a person reviews and sends them in Invoisin. What the assistant can reach follows your role in the workspace and the access you choose when you connect.",
+        "longDescription": "Invoisin is invoicing and time tracking for service companies: freelancers, agencies, consultants and law firms.\n\nLog hours by describing the work, or turn a coding session into a time entry with a note a client can read. See what hasn't been billed and draft the invoice. Draft quotes from a brief. Review the week for gaps and overdue invoices. Bring clients, time, expenses and invoices over from another system as CSV, with a preview before anything is saved and an undo after.\n\nNew invoices and quotes start as drafts: a person reviews and sends them in Invoisin. What the assistant can reach follows your role in the workspace and the access you choose when you connect.",
         "category": "Productivity",
         "capabilities": [
           "Read",
@@ -47,53 +47,31 @@
             {
               "description": "Log time from a sentence",
               "prompt": "Log 1.5 hours on the Northlight website today for wireframes.",
-              "tools_triggered": [
-                "list_projects",
-                "log_time_entry"
-              ],
+              "tools_triggered": "list_projects, log_time_entry",
               "expected_behavior": "Finds the project and its matching task, logs 1.5 hours for today and reports the entry."
             },
             {
               "description": "Find and bill unbilled work",
               "prompt": "What haven't I billed Halden & Rowe for? Draft the invoice.",
-              "tools_triggered": [
-                "list_clients",
-                "list_unbilled_time",
-                "list_invoices",
-                "create_invoice"
-              ],
+              "tools_triggered": "list_clients, list_unbilled_time, list_invoices, create_invoice",
               "expected_behavior": "Shows unbilled hours and amount, creates a draft invoice and says the user has to review and send it."
             },
             {
               "description": "Draft a quote",
               "prompt": "Quote Northlight for a gift box: concept 8 hours, artwork 14 hours, at 100 an hour.",
-              "tools_triggered": [
-                "list_clients",
-                "create_quote"
-              ],
+              "tools_triggered": "list_clients, create_quote",
               "expected_behavior": "Shows two lines totalling 2,200, then creates a draft quote after confirmation."
             },
             {
               "description": "Review the week",
               "prompt": "How did my week go? Anything missing from my timesheet?",
-              "tools_triggered": [
-                "list_time_entries",
-                "list_unbilled_time",
-                "list_invoices"
-              ],
+              "tools_triggered": "list_time_entries, list_unbilled_time, list_invoices",
               "expected_behavior": "Gives totals by project, points out days with no time, unbilled work and overdue invoices. Changes nothing."
             },
             {
               "description": "Import time from a CSV",
               "prompt": "Import this CSV into Invoisin; everything in it was already invoiced: Date,Client,Project,Hours,Billable\n2026-01-05,Northlight,Website,2.5,yes\n2026-01-06,Northlight,Website,3,yes",
-              "tools_triggered": [
-                "start_import",
-                "add_import_file",
-                "map_import_file",
-                "preview_import",
-                "commit_import",
-                "get_import"
-              ],
+              "tools_triggered": "start_import, add_import_file, map_import_file, preview_import, commit_import, get_import",
               "expected_behavior": "Maps the columns, shows a preview of 2 new entries and 5.5 hours with none waiting to be invoiced, and commits only after confirmation."
             }
           ],
