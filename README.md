@@ -42,7 +42,7 @@ With your permission, the assistant can also change and delete things in your wo
 The plugin holds only instructions and the address of Invoisin's server, `https://invoisin.com/mcp`. It contains no scripts or programs. Two skills may ask your assistant to run a command in your terminal, under your assistant's own permission settings:
 
 - `log-coding-session` reads your commit history with `git log` when you ask to log a day or a range.
-- `import-data` uploads the CSV files you chose to invoisin.com with `curl`. Without a terminal, the assistant sends their text through the connection instead.
+- `import-data` uploads the CSV files you chose to invoisin.com with `curl`. The command is written in the skill; nothing the server returns is run. Without a terminal, the assistant sends their text through the connection instead.
 
 ## Help
 

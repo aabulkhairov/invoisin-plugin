@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "invoisin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Track time, bill unbilled hours, draft quotes and import your history from other tools, in Invoisin: invoicing and time tracking for service companies.",
   "author": {
     "name": "Nocodo LTD",
